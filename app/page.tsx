@@ -235,10 +235,11 @@ export default function Accueil() {
                 >
                   <span className="text-3xl">🛒</span> Enregistrer une vente
                 </Link>
-                <div className="flex items-center gap-3 rounded-2xl bg-white p-5 text-lg font-semibold text-slate-400 shadow-sm sm:flex-col sm:items-start">
+                <Link
+                  href="/produits/nouveau"
+                  className="flex items-center gap-3 rounded-2xl bg-white p-5 text-lg font-bold text-slate-900 shadow-sm transition hover:bg-emerald-50 active:scale-95 sm:flex-col sm:items-start">
                   <span className="text-3xl">📦</span> Ajouter un produit
-                  <span className="ml-auto text-xs sm:ml-0">bientôt</span>
-                </div>
+                </Link>
                 <div className="flex items-center gap-3 rounded-2xl bg-white p-5 text-lg font-semibold text-slate-400 shadow-sm sm:flex-col sm:items-start">
                   <span className="text-3xl">🚚</span> Réapprovisionner le stock
                   <span className="ml-auto text-xs sm:ml-0">bientôt</span>
